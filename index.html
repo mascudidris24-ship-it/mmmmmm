@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Duuc ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, gold, #fff2a8, pink);
+    font-family: "Georgia", serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+  }
+
+  .card {
+    background: rgba(255,255,255,0.95);
+    padding: 30px;
+    max-width: 650px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 0 30px gold;
+    position: relative;
+    z-index: 2;
+  }
+
+  h1 {
+    font-size: 2.8rem;
+    color: goldenrod;
+    text-shadow: 0 0 10px gold;
+    margin-bottom: 15px;
+  }
+
+  .love {
+    font-size: 3.5rem;
+    color: crimson;
+    margin: 10px 0;
+    text-shadow: 0 0 15px pink;
+  }
+
+  p {
+    font-size: 1.1rem;
+    color: #333;
+    line-height: 1.6;
+  }
+
+  .queen {
+    color: goldenrod;
+    font-weight: bold;
+  }
+
+  /* Balloons */
+  .balloon {
+    position: absolute;
+    bottom: -150px;
+    width: 60px;
+    height: 80px;
+    background: radial-gradient(circle at 30% 30%, #fff, pink);
+    border-radius: 50%;
+    animation: float 8s infinite ease-in;
+    opacity: 0.8;
+  }
+
+  .balloon::after {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 40px;
+    background: #999;
+    left: 50%;
+    top: 80px;
+  }
+
+  @keyframes float {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-120vh); }
+  }
+
+  .b1 { left: 10%; animation-duration: 9s; }
+  .b2 { left: 30%; animation-duration: 11s; }
+  .b3 { left: 50%; animation-duration: 10s; }
+  .b4 { left: 70%; animation-duration: 12s; }
+  .b5 { left: 90%; animation-duration: 8s; }
+
+  @media (max-width: 600px) {
+    h1 { font-size: 2.2rem; }
+    .love { font-size: 3rem; }
+  }
+</style>
+</head>
+
+<body>
+
+<!-- Balloons -->
+<div class="balloon b1"></div>
+<div class="balloon b2"></div>
+<div class="balloon b3"></div>
+<div class="balloon b4"></div>
+<div class="balloon b5"></div>
+
+<div class="card">
+  <h1>For Duuc 🌹</h1>
+
+  <div class="love">LOVE ❤️</div>
+
+  <p><strong>Who did you think you are talking to?</strong></p>
+
+  <p>
+    Duuc, this is me — the one who was wrong.<br>
+    My ego spoke where my heart should have.<br><br>
+
+    I genuinely miss you.<br>
+    Even now, at 2 am, you are on my mind.<br><br>
+
+    Today I kept thinking about how Valentine month has begun,
+    yet we are not talking like soulmates… and that hurts deeply.<br><br>
+
+    You deserve an apology fit for a <span class="queen">queen 🌹🌸</span>.<br><br>
+
+    Not my enemy…<br>
+    but the love of my life ❤️<br><br>
+
+    I promise — truly — I will never wrong you again.
+  </p>
+</div>
+
+</body>
+</html>
